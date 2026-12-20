@@ -1,4 +1,4 @@
-# Week 6 - ChatGPT on my own documents
+# ChatGPT on my own documents
 
 ## What I did
 I used the `chatgpt-retrieval` code from the course video to build a chatbot that answers
