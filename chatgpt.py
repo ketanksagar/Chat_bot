@@ -1,5 +1,4 @@
 """
-Week 6 - Your own ChatGPT that answers questions from your own documents
 
   1. LOAD- read every document in the data/ folder (PDF, txt, md)
   2. SPLIT- cut the text into small overlapping chunks
